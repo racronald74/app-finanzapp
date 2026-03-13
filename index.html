@@ -2,94 +2,86 @@
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard Finanzapp</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="css/styles.css">
+<title>App Finanzas - Dashboard</title>
+
+<link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
 
-    <!-- CONTENEDOR PRINCIPAL -->
-    <div class="app-container">
+<header class="header">
 
-        <!-- SIDEBAR / MENU -->
-        <aside class="sidebar">
+<h1>App Finanzas Personales</h1>
 
-            <h2>Finanzapp</h2>
+<nav aria-label="Navegación principal">
+<ul class="menu">
+<li><a href="#">Dashboard</a></li>
+<li><a href="pages/ingresos.html">Ingresos</a></li>
+<li><a href="pages/gastos.html">Gastos</a></li>
+<li><a href="pages/obligaciones.html">Obligaciones</a></li>
+<li><a href="pages/metas.html">Metas</a></li>
+<li><a href="pages/reportes.html">Reportes</a></li>
+</ul>
+</nav>
 
-            <nav>
-                <ul>
-                    <li><a href="#">Dashboard</a></li>
-                    <li><a href="pages/ingresos.html">Ingresos</a></li>
-                    <li><a href="pages/gastos.html">Gastos</a></li>
-                    <li><a href="pages/obligaciones.html">Obligaciones</a></li>
-                    <li><a href="pages/metas.html">Metas</a></li>
-                    <li><a href="pages/reportes.html">Reportes</a></li>
-                </ul>
-            </nav>
+</header>
 
-        </aside>
+<main class="contenedor">
 
-        <!-- CONTENIDO PRINCIPAL -->
-        <main class="main-content">
+<section class="resumen">
 
-            <!-- HEADER -->
-            <header class="header">
+<h2>Resumen financiero</h2>
 
-                <div class="header-left">
-                    <h1>Dashboard</h1>
-                </div>
+<div class="cards">
 
-                <div class="header-right">
-                    <button>Perfil</button>
-                </div>
+<div class="card">
+<h3>Saldo disponible</h3>
+<p class="valor">$1.000.000</p>
+</div>
 
-            </header>
+<div class="card">
+<h3>Ingresos del mes</h3>
+<p class="valor">$2.500.000</p>
+</div>
 
-            <!-- RESUMEN FINANCIERO -->
-            <section class="summary">
+<div class="card">
+<h3>Gastos del mes</h3>
+<p class="valor">$1.500.000</p>
+</div>
 
-                <div class="card">
-                    <h3>Saldo disponible</h3>
-                    <p>$0</p>
-                </div>
+<div class="card">
+<h3>Obligaciones</h3>
+<p class="valor">$800.000</p>
+</div>
 
-                <div class="card">
-                    <h3>Ingresos del mes</h3>
-                    <p>$0</p>
-                </div>
+</div>
 
-                <div class="card">
-                    <h3>Gastos del mes</h3>
-                    <p>$0</p>
-                </div>
+</section>
 
-                <div class="card">
-                    <h3>Obligaciones</h3>
-                    <p>$0</p>
-                </div>
+<section class="graficos">
 
-            </section>
+<h2>Visualización financiera</h2>
 
-            <!-- GRAFICOS O CONTENIDO -->
-            <section class="charts">
+<div class="grafico">
+<p>Espacio para gráfico de gastos</p>
+</div>
 
-                <div class="chart-box">
-                    <h3>Resumen financiero</h3>
-                </div>
+<div class="grafico">
+<p>Espacio para gráfico de ingresos</p>
+</div>
 
-                <div class="chart-box">
-                    <h3>Distribución de gastos</h3>
-                </div>
+</section>
 
-            </section>
+</main>
 
-        </main>
+<footer class="footer">
 
-    </div>
+<p>Prototipo aplicación de finanzas personales</p>
+
+</footer>
 
 </body>
-
 </html>
